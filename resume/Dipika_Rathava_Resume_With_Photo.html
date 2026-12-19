@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Dipika Rathava — Software Engineering Resume</title>
+    <style>
+      @page {
+        size: A4;
+        margin: 0.45in 0.5in;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font-family: 'Georgia', 'Times New Roman', serif;
+        font-size: 10pt;
+        line-height: 1.38;
+        color: #111111;
+        background: #ffffff;
+      }
+      a {
+        color: #111111;
+        text-decoration: underline;
+        text-underline-offset: 2px;
+      }
+      header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 16px;
+        margin-bottom: 10px;
+      }
+      .header-text {
+        flex: 1;
+      }
+      .header-photo {
+        width: 68px;
+        height: 68px;
+        border-radius: 50%;
+        overflow: hidden;
+        border: 1px solid #d4d4d8;
+        flex-shrink: 0;
+      }
+      .header-photo img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center center;
+        transform: scale(1.12);
+        display: block;
+      }
+      h1 {
+        margin: 0 0 4px;
+        font-size: 20pt;
+        font-weight: 700;
+        letter-spacing: 0.02em;
+      }
+      .contact-line {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        font-size: 9pt;
+        color: #27272a;
+      }
+      section {
+        margin-bottom: 10px;
+      }
+      h2 {
+        margin: 0 0 5px;
+        font-size: 10.5pt;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        border-bottom: 1px solid #111111;
+        padding-bottom: 2px;
+      }
+      .entry {
+        margin-bottom: 7px;
+      }
+      .entry-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 12px;
+      }
+      .entry-title {
+        font-weight: 700;
+        font-size: 10pt;
+      }
+      .entry-meta {
+        font-size: 9.2pt;
+        color: #27272a;
+        white-space: nowrap;
+      }
+      .entry-sub {
+        display: flex;
+        justify-content: space-between;
+        font-style: italic;
+        font-size: 9.4pt;
+        color: #27272a;
+        margin-bottom: 2px;
+      }
+      ul {
+        margin: 2px 0 0;
+        padding-left: 16px;
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        font-size: 9.3pt;
+      }
+      li {
+        margin-bottom: 2.5px;
+      }
+      .skills-list {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        font-size: 9.3pt;
+        display: flex;
+        flex-direction: column;
+        gap: 3px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="header-text">
+        <h1>DIPIKA RATHAVA</h1>
+        <div class="contact-line">
+          Bengaluru, Karnataka, India &nbsp;|&nbsp;
+          <a href="mailto:drathava847@gmail.com">drathava847@gmail.com</a><br />
+          <a href="https://github.com/drathava847-beep">github.com/drathava847-beep</a> &nbsp;|&nbsp;
+          <a href="https://www.linkedin.com/in/dipika-rathava-89260b42b/">linkedin.com/in/dipika-rathava-89260b42b</a>
+        </div>
+      </div>
+      <div class="header-photo">
+        <img src="../public/profile.jpg" alt="Dipika Rathava" />
+      </div>
+    </header>
+
+    <section>
+      <h2>Education</h2>
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">Newton School of Technology, Bengaluru</span>
+          <span class="entry-meta">Bengaluru, India</span>
+        </div>
+        <div class="entry-sub">
+          <span>B.Tech in Computer Science and Engineering (AI &amp; ML)</span>
+          <span>First-Year Undergraduate (Currently Pursuing)</span>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Technical Skills</h2>
+      <div class="skills-list">
+        <div><strong>Languages:</strong> Python, HTML, CSS, JavaScript (learning)</div>
+        <div><strong>Developer Tools:</strong> Git, GitHub, UNIX / Command Line</div>
+        <div><strong>Focus Areas:</strong> Open-Source Software Development, Web Development</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Open-Source Contributions</h2>
+
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">
+            Femto (<a href="https://github.com/codewithzaqar/femto">codewithzaqar/femto</a>)
+          </span>
+          <span class="entry-meta">Oct 2026</span>
+        </div>
+        <div class="entry-sub">
+          <span>Open-Source Contributor · Pure-Python Terminal Text Editor (curses)</span>
+          <span>7 Merged Pull Requests</span>
+        </div>
+        <ul>
+          <li>
+            Implemented fast-fail handling to prevent UI freezes on blocking edge cases
+            (<a href="https://github.com/codewithzaqar/femto/pull/50">PR #50</a>) and added
+            configurable color themes with RGB fallback support
+            (<a href="https://github.com/codewithzaqar/femto/pull/49">PR #49</a>).
+          </li>
+          <li>
+            Resolved Unicode combining character width
+            (<a href="https://github.com/codewithzaqar/femto/pull/28">PR #28</a>) and ZWJ emoji
+            width (<a href="https://github.com/codewithzaqar/femto/pull/24">PR #24</a>)
+            calculations to fix terminal cursor alignment.
+          </li>
+          <li>
+            Fixed tab completion (<a href="https://github.com/codewithzaqar/femto/pull/30">PR #30</a>),
+            updated search match highlighting (<a href="https://github.com/codewithzaqar/femto/pull/27">PR #27</a>),
+            and added tests for hard-wrap visual positioning
+            (<a href="https://github.com/codewithzaqar/femto/pull/26">PR #26</a>).
+          </li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">
+            DevForge (<a href="https://github.com/NST-DEVFORGE/DevForge">NST-DEVFORGE/DevForge</a>)
+          </span>
+          <span class="entry-meta">Sep 2026 – Oct 2026</span>
+        </div>
+        <div class="entry-sub">
+          <span>Contributor · Collaborative Web Platform</span>
+          <span>2 Merged Pull Requests</span>
+        </div>
+        <ul>
+          <li>
+            Implemented a dedicated error boundary page to handle runtime UI errors gracefully
+            (<a href="https://github.com/NST-DEVFORGE/DevForge/pull/173">PR #173</a>) and removed a
+            conflicting global canonical URL
+            (<a href="https://github.com/NST-DEVFORGE/DevForge/pull/144">PR #144</a>).
+          </li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">
+            Clawmetry (<a href="https://github.com/vivekchand/clawmetry">vivekchand/clawmetry</a>)
+          </span>
+          <span class="entry-meta">Sep 2026</span>
+        </div>
+        <div class="entry-sub">
+          <span>Contributor · AI Agent Runtime Observability (Python)</span>
+          <span>1 Merged Pull Request</span>
+        </div>
+        <ul>
+          <li>
+            Integrated native OpenClaw approvals into the observability workflow
+            (<a href="https://github.com/vivekchand/clawmetry/pull/6102">PR #6102</a>).
+          </li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">
+            Microsoft Data Science for Beginners (<a href="https://github.com/nst-org/microsoft-Data-Science-For-Beginners">nst-org/microsoft-Data-Science-For-Beginners</a>)
+          </span>
+          <span class="entry-meta">Dec 2026</span>
+        </div>
+        <div class="entry-sub">
+          <span>Documentation Contributor</span>
+          <span>Open Pull Request</span>
+        </div>
+        <ul>
+          <li>
+            Submitted documentation update for Lesson 17 terminology
+            (<a href="https://github.com/nst-org/microsoft-Data-Science-For-Beginners/pull/34">PR #34</a>, open).
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">
+            LLM-Pipeline-explorer (<a href="https://github.com/drathava847-beep/LLM-Pipeline-explorer">GitHub</a>)
+          </span>
+          <span class="entry-meta">In Development</span>
+        </div>
+        <div class="entry-sub">
+          <span>HTML, CSS, JavaScript</span>
+        </div>
+        <ul>
+          <li>
+            Developing an interactive web-based explorer to visualize and understand the stages of
+            a Large Language Model pipeline.
+          </li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">
+            ApexOps (<a href="https://github.com/drathava847-beep/ApexOps">GitHub</a>) &amp;
+            digital-detective-8465 (<a href="https://github.com/drathava847-beep/digital-detective-8465">GitHub</a>)
+          </span>
+          <span class="entry-meta">2026</span>
+        </div>
+        <div class="entry-sub">
+          <span>HTML, Python</span>
+        </div>
+        <ul>
+          <li>
+            Built personal web and Python repositories to practice structured front-end layout,
+            Python problem-solving, and Git/GitHub workflows.
+          </li>
+        </ul>
+      </div>
+    </section>
+  </body>
+</html>
