@@ -33,9 +33,29 @@ export function Navbar({ theme, onToggleTheme }: NavbarProps) {
       </a>
       <div className="container navbar-inner">
         <Link to="/" className="navbar-brand" onClick={handleNavClick}>
-          <span className="brand-mark" aria-hidden="true">
-            DR
-          </span>
+          <svg
+            className="brand-logo"
+            width="34"
+            height="34"
+            viewBox="0 0 40 40"
+            fill="none"
+            aria-hidden="true"
+          >
+            <rect width="40" height="40" rx="10" className="logo-bg" />
+            <path
+              d="M11 11.5H17.5C21.6421 11.5 25 14.8579 25 19C25 23.1421 21.6421 26.5 17.5 26.5H11V11.5Z"
+              className="logo-stroke"
+              strokeWidth="2.4"
+              strokeLinejoin="round"
+            />
+            <path
+              d="M21.5 20.5L28.5 28.5"
+              className="logo-accent-stroke"
+              strokeWidth="2.6"
+              strokeLinecap="round"
+            />
+            <circle cx="28.5" cy="12.5" r="2.5" className="logo-accent-fill" />
+          </svg>
           <span className="brand-name">Dipika Rathava</span>
         </Link>
 

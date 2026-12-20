@@ -25,18 +25,30 @@
   letter-spacing: -0.02em;
 }
 
-.brand-mark {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 32px;
-  height: 32px;
-  border-radius: var(--radius-sm);
-  background-color: var(--text-primary);
-  color: var(--bg-primary);
-  font-family: var(--font-mono);
-  font-size: 0.78rem;
-  font-weight: 600;
+.brand-logo {
+  display: block;
+  flex-shrink: 0;
+  transition: transform var(--transition-fast);
+}
+
+.navbar-brand:hover .brand-logo {
+  transform: scale(1.06);
+}
+
+.logo-bg {
+  fill: var(--text-primary);
+}
+
+.logo-stroke {
+  stroke: var(--bg-primary);
+}
+
+.logo-accent-stroke {
+  stroke: var(--accent-primary);
+}
+
+.logo-accent-fill {
+  fill: var(--accent-primary);
 }
 
 .brand-name {
