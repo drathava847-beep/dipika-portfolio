@@ -8,7 +8,7 @@ export const skillsData: SkillCategory[] = [
     description: 'Technologies used across coursework, personal projects, and open-source PRs.',
     items: [
       { name: 'Python', level: 'Practical experience', context: 'Terminal tooling, scripting, and problem solving' },
-      { name: 'HTML & CSS', level: 'Practical experience', context: 'Web interfaces and open-source UI fixes' },
+      { name: 'HTML', level: 'Currently learning', context: 'Web interfaces and structure' },
       { name: 'JavaScript', level: 'Currently learning' },
       { name: 'Git & GitHub', level: 'Practical experience', context: 'Branching, pull requests, and collaborative workflows' },
       { name: 'UNIX / Command Line', level: 'Practical experience' },
