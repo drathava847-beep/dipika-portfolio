@@ -4,6 +4,7 @@ import { openSourceIntro, openSourceOrgsData, pullRequestsData } from '../data/o
 import { profileData } from '../data/profile';
 import { useGitHubData } from '../hooks/useGitHubData';
 import type { PRStatus } from '../types/portfolio';
+import { OpenSourceLinks } from '../components/OpenSourceLinks';
 
 const PR_STATUSES: Array<'All' | PRStatus> = ['All', 'Merged', 'Open', 'Draft', 'Work in progress'];
 
@@ -55,16 +56,7 @@ export function OpenSourcePage() {
                 </span>
               ))}
             </div>
-            <div style={{ display: 'flex', gap: '12px', flexWrap: 'wrap' }}>
-              <a href={org.officialUrl} target="_blank" rel="noreferrer" className="btn btn-secondary">
-                Website <ExternalLink size={14} />
-              </a>
-              {org.repoUrl && (
-                <a href={org.repoUrl} target="_blank" rel="noreferrer" className="btn btn-ghost">
-                  <Code2 size={14} /> Repositories
-                </a>
-              )}
-            </div>
+            <OpenSourceLinks org={org} />
           </article>
         ))}
       </div>
@@ -104,11 +96,16 @@ export function OpenSourcePage() {
                 {pr.title} ({pr.prNumber})
               </h3>
               <p style={{ fontSize: '0.9rem', marginBottom: '10px' }}>{pr.description}</p>
-              {pr.prUrl && (
-                <a href={pr.prUrl} target="_blank" rel="noreferrer" className="btn btn-secondary">
-                  View Pull Request <ExternalLink size={14} />
+              <div className="card-links">
+                {pr.prUrl && (
+                  <a href={pr.prUrl} target="_blank" rel="noopener noreferrer" className="btn btn-secondary">
+                    View Pull Request <ExternalLink size={14} />
+                  </a>
+                )}
+                <a href={`https://github.com/${pr.repository}`} target="_blank" rel="noopener noreferrer" className="btn btn-ghost" aria-label={`View ${pr.repository} repository`}>
+                  <Code2 size={14} /> Repository
                 </a>
-              )}
+              </div>
             </article>
           ))}
         </div>

@@ -1,6 +1,7 @@
 import { ArrowRight, ExternalLink, GitPullRequest } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { openSourceIntro, openSourceOrgsData, pullRequestsData } from '../../data/openSource';
+import { OpenSourceLinks } from '../OpenSourceLinks';
 import './Sections.css';
 
 export function OpenSourcePreviewSection() {
@@ -34,18 +35,29 @@ export function OpenSourcePreviewSection() {
                   </span>
                 ))}
               </div>
-              <a
-                href={org.officialUrl}
-                target="_blank"
-                rel="noreferrer"
-                className="btn btn-ghost"
-                style={{ paddingLeft: 0 }}
-              >
-                Visit Organization <ExternalLink size={14} />
-              </a>
+              <OpenSourceLinks org={org} />
             </article>
           ))}
         </div>
+
+        {visiblePRs.some((pr) => pr.prUrl) && (
+          <div className="card" style={{ marginBottom: '28px' }}>
+            <h3 style={{ fontSize: '1.2rem', marginBottom: '16px' }}>Individual Contributions</h3>
+            <ul className="contribution-links">
+              {visiblePRs.filter((pr) => pr.prUrl).map((pr) => (
+                <li key={pr.id}>
+                  <a href={pr.prUrl!} target="_blank" rel="noopener noreferrer" className="contribution-link">
+                    <span>
+                      <span className="contribution-title">{pr.title} <ExternalLink size={13} aria-hidden="true" /></span>
+                      <span className="contribution-meta">{pr.repository} · {pr.prNumber}</span>
+                    </span>
+                    <span className="tag tag-accent">{pr.status}</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
 
         <div
           className="card"

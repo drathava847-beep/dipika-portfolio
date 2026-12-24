@@ -47,7 +47,7 @@ export const projectsData: ProjectItem[] = [
     architecture: 'Static web project.',
     individualContribution: 'Author and maintainer.',
     githubUrl: 'https://github.com/drathava847-beep/ApexOps',
-    liveUrl: null,
+    liveUrl: 'https://apexops-seven.vercel.app/',
     docsUrl: null,
     thumbnailUrl: null,
   },

@@ -38,6 +38,7 @@ export const openSourceOrgsData: OpenSourceOrg[] = [
     status: 'Active contributor',
     officialUrl: 'https://github.com/codewithzaqar/femto',
     repoUrl: 'https://github.com/codewithzaqar/femto',
+    contributionsUrl: 'https://github.com/codewithzaqar/femto/pulls?q=is%3Apr+author%3Adrathava847-beep',
   },
   {
     id: 'devforge',
@@ -50,6 +51,7 @@ export const openSourceOrgsData: OpenSourceOrg[] = [
     status: 'Active contributor',
     officialUrl: 'https://github.com/NST-DEVFORGE/DevForge',
     repoUrl: 'https://github.com/NST-DEVFORGE/DevForge',
+    contributionsUrl: 'https://github.com/NST-DEVFORGE/DevForge/pulls?q=is%3Apr+author%3Adrathava847-beep',
   },
   {
     id: 'clawmetry',
@@ -62,6 +64,7 @@ export const openSourceOrgsData: OpenSourceOrg[] = [
     status: 'Active contributor',
     officialUrl: 'https://github.com/vivekchand/clawmetry',
     repoUrl: 'https://github.com/vivekchand/clawmetry',
+    contributionsUrl: 'https://github.com/vivekchand/clawmetry/pulls?q=is%3Apr+author%3Adrathava847-beep',
   },
   {
     id: 'open-food-facts',

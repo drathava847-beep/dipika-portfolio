@@ -117,6 +117,7 @@ export interface OpenSourceOrg {
   status: 'Exploring' | 'Active contributor' | 'Past contributor';
   officialUrl: string;
   repoUrl?: string;
+  contributionsUrl?: string;
 }
 
 export type PRStatus = 'Merged' | 'Open' | 'Draft' | 'Closed' | 'Work in progress';

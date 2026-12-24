@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { ArrowUpRight, FolderGit2 } from 'lucide-react';
+import { ArrowUpRight, Code2, ExternalLink, FolderGit2 } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { projectsData } from '../../data/projects';
 import './Sections.css';
@@ -69,10 +69,22 @@ export function ProjectsSection() {
                       </span>
                     ))}
                   </div>
-                  <Link to={`/projects/${project.slug}`} className="btn btn-secondary">
-                    Read Case Study
-                    <ArrowUpRight size={15} />
-                  </Link>
+                  <div className="card-links">
+                    {project.githubUrl && (
+                      <a href={project.githubUrl} target="_blank" rel="noopener noreferrer" className="btn btn-secondary" aria-label={`View ${project.name} on GitHub`}>
+                        <Code2 size={15} /> GitHub
+                      </a>
+                    )}
+                    {project.liveUrl && (
+                      <a href={project.liveUrl} target="_blank" rel="noopener noreferrer" className="btn btn-primary" aria-label={`Open ${project.name} live demo`}>
+                        <ExternalLink size={15} /> Live Demo
+                      </a>
+                    )}
+                    <Link to={`/projects/${project.slug}`} className="btn btn-ghost">
+                      Read Case Study
+                      <ArrowUpRight size={15} />
+                    </Link>
+                  </div>
                 </article>
               ))}
             </div>
